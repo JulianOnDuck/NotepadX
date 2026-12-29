@@ -1,5 +1,6 @@
 # build output
 /target/
+/dist/
 
 # machine-specific cargo config (absolute linker path)
 /.cargo/

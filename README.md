@@ -76,6 +76,56 @@ notepadx --help                          显示帮助
 
 > 说明：原工作区中的 `.cargo/config.toml` 包含本机工具链的绝对链接器路径，未纳入仓库；`rust-toolchain.toml` 指定了 `stable-x86_64-pc-windows-gnu` 工具链，如在其它平台构建请按本机环境调整。
 
+## 打包与安装
+
+`scripts/` 目录提供打包与安装脚本，以下命令均在仓库根目录（即 `app/`，与 `Cargo.toml` 同级）执行。
+
+### 方式一：便携 ZIP + PowerShell 安装脚本（无需额外工具）
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\package.ps1
+```
+
+脚本会自动运行 `cargo test` 与 `cargo build --release`（均带 `--locked`），然后生成：
+
+- `dist/NotepadX-1.0.0-win64.zip`：便携包，内含 `notepadx.exe`、`install.ps1`、`uninstall.ps1`、`README.md`、`LICENSE`、`samples/`、`version.txt`
+- `dist/SHA256SUMS.txt`：产物 SHA-256 校验值
+
+解压 ZIP 后运行安装脚本（按当前用户安装，无需管理员权限）：
+
+```powershell
+cd NotepadX-1.0.0-win64
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+默认安装到 `%LOCALAPPDATA%\Programs\NotepadX`，创建开始菜单快捷方式，注册“Win+R → notepadx”与“打开方式”，并在“设置 → 应用”中注册卸载项（卸载程序为安装目录下的 `uninstall.ps1`）。常用参数：
+
+| 参数 | 作用 |
+| --- | --- |
+| `-DesktopShortcut` | 创建桌面快捷方式 |
+| `-AddToPath` | 将安装目录加入当前用户 PATH |
+| `-ContextMenu` | 在文件右键菜单添加 “Open with NotepadX” |
+| `-InstallDir <目录>` | 自定义安装目录 |
+| `-Force` | 安装/卸载前强制关闭正在运行的 NotepadX |
+| `-NoLaunch` | 安装完成后不自动启动 |
+| `-NoPause` | 结束时不等待按回车（便于脚本或自动化调用） |
+
+卸载：在“设置 → 应用 → 已安装的应用”中卸载，或运行安装目录下的 `uninstall.ps1`（加 `-Quiet` 可在脚本中静默卸载；加 `-PurgeConfig` 会同时删除 `%APPDATA%\NotepadX` 下的用户设置，默认保留）。
+
+### 方式二：标准 Windows 安装向导（Inno Setup，可选）
+
+安装 [Inno Setup](https://jrsoftware.org/isdl.php) 6 或 7（提供 `ISCC.exe`，可在 PATH 中或默认安装目录）后运行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\package.ps1 -Setup
+```
+
+除 ZIP 外还会生成 `dist\NotepadX-Setup-1.0.0-win64.exe`：标准安装向导，可选择桌面快捷方式、右键菜单、“打开方式”注册，并在“设置 → 应用”注册由 Inno Setup 管理的卸载程序；安装范围支持当前用户或所有用户。脚本会自动搜索 `ISCC.exe`，也可用 `-IsccPath <路径>` 显式指定。
+
+`package.ps1` 其它参数：`-SkipTests` 跳过测试、`-SkipBuild` 复用已有 `target\release\notepadx.exe`、`-NoZip` 不生成 ZIP、`-OutputDir <目录>` 指定输出目录（默认 `dist\`）、`-Version <x.y.z>` 覆盖版本号（默认读取 `Cargo.toml`）。
+
+> 说明：发布版 `notepadx.exe` 已静态链接 GNU 运行时，单文件即可运行；`target/`、`dist/` 均不纳入 Git。脚本内提示文字为英文，以避免 Windows PowerShell 5.1 的编码问题。
+
 ## 目录结构
 
 ```
@@ -95,6 +145,11 @@ src/
   keywords.rs    各语言关键字表
   hashes.rs      MD5/SHA-1/SHA-256/SHA-512 实现
   charsets.rs    Windows 代码页编解码
+scripts/         打包与安装脚本
+  package.ps1      测试 + 发布构建 + 生成 ZIP / Inno Setup 安装包
+  install.ps1      按当前用户安装（快捷方式、PATH、右键菜单、卸载项）
+  uninstall.ps1    卸载脚本（由安装脚本复制到安装目录）
+  installer/NotepadX.iss  Inno Setup 安装向导脚本（可选）
 samples/         示例文件
 shots/           界面截图（菜单、对话框、面板等）
 MECHANICS.md     原版行为核对与实现说明
