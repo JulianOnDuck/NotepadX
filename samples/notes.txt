@@ -1,0 +1,19 @@
+Shopping list
+=============
+
+Milk
+Eggs
+Bread
+Apples
+Coffee beans
+
+Notes:
+- Remember to bring reusable bags.
+- The bakery closes at 6 pm on Sundays.
+- Check the pantry before buying pasta.
+
+A quick checklist:
+[x] Back up the photos
+[x] Water the plants
+[ ] Reply to the email from Sam
+[ ] Book the train tickets

@@ -1,0 +1,7 @@
+# build output
+/target/
+
+# machine-specific cargo config (absolute linker path)
+/.cargo/
+
+*.log

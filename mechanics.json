@@ -1,0 +1,549 @@
+{
+  "version": 1,
+  "product": "NotepadX",
+  "model": "Notepad++ v8.9",
+  "values": [
+    {
+      "name": "default window width",
+      "group": "layout",
+      "value": 1120,
+      "unit": "px",
+      "estimated": true
+    },
+    {
+      "name": "default window height",
+      "group": "layout",
+      "value": 720,
+      "unit": "px",
+      "estimated": true
+    },
+    {
+      "name": "minimum window width",
+      "group": "layout",
+      "value": 520,
+      "unit": "px",
+      "estimated": true
+    },
+    {
+      "name": "minimum window height",
+      "group": "layout",
+      "value": 320,
+      "unit": "px",
+      "estimated": true
+    },
+    {
+      "name": "menu bar height",
+      "group": "layout",
+      "value": 25,
+      "unit": "px",
+      "source": "captured original UI; app/src/app.rs TopBottomPanel np_menubar"
+    },
+    {
+      "name": "toolbar height",
+      "group": "layout",
+      "value": 33,
+      "unit": "px",
+      "source": "captured original UI; app/src/app.rs TopBottomPanel np_toolbar"
+    },
+    {
+      "name": "tab bar height",
+      "group": "layout",
+      "value": 27,
+      "unit": "px",
+      "source": "captured original UI; app/src/app.rs TopBottomPanel np_tabs"
+    },
+    {
+      "name": "status bar height",
+      "group": "layout",
+      "value": 23,
+      "unit": "px",
+      "source": "captured original UI; app/src/app.rs TopBottomPanel np_status"
+    },
+    {
+      "name": "line number margin minimum width",
+      "group": "layout",
+      "value": 44,
+      "unit": "px",
+      "source": "app/src/editor.rs num_w = max(digits * cell_width + 16, 44); original width estimated from capture"
+    },
+    {
+      "name": "bookmark margin width",
+      "group": "layout",
+      "value": 12,
+      "unit": "px",
+      "source": "app/src/editor.rs bm_w; measured from original capture"
+    },
+    {
+      "name": "fold margin width",
+      "group": "layout",
+      "value": 16,
+      "unit": "px",
+      "source": "app/src/editor.rs fold_w; measured from original capture"
+    },
+    {
+      "name": "scrollbar thickness",
+      "group": "layout",
+      "value": 14,
+      "unit": "px",
+      "source": "app/src/editor.rs sb_w; measured from original capture"
+    },
+    {
+      "name": "toolbar button count",
+      "group": "layout",
+      "value": 23,
+      "unit": "buttons",
+      "source": "captured original UI; app/src/chrome.rs toolbar()"
+    },
+    {
+      "name": "window title format",
+      "group": "chrome",
+      "value": "{file name} - NotepadX",
+      "source": "original title format '{file} - Notepad++'; product name replaced with NotepadX on request"
+    },
+    {
+      "name": "light editor font",
+      "group": "theme-light",
+      "value": "Courier New",
+      "source": "stylers.model.xml Default Style fontName; FUN_14005b160 at 0x14005b160 (CreateFontIndirectW with Courier New)"
+    },
+    {
+      "name": "light editor font size",
+      "group": "theme-light",
+      "value": 10,
+      "unit": "pt",
+      "source": "stylers.model.xml Default Style fontSize"
+    },
+    {
+      "name": "light editor background",
+      "group": "theme-light",
+      "value": "#FFFFFF",
+      "source": "stylers.model.xml Default Style bgColor"
+    },
+    {
+      "name": "light editor text",
+      "group": "theme-light",
+      "value": "#000000",
+      "source": "stylers.model.xml Default Style fgColor"
+    },
+    {
+      "name": "light current line background",
+      "group": "theme-light",
+      "value": "#E8E8FF",
+      "source": "stylers.model.xml Current line background colour"
+    },
+    {
+      "name": "light selection background",
+      "group": "theme-light",
+      "value": "#C0C0C0",
+      "source": "stylers.model.xml Selected text colour"
+    },
+    {
+      "name": "light caret colour",
+      "group": "theme-light",
+      "value": "#8000FF",
+      "source": "stylers.model.xml Caret colour"
+    },
+    {
+      "name": "light line number foreground",
+      "group": "theme-light",
+      "value": "#808080",
+      "source": "stylers.model.xml Line number margin fgColor"
+    },
+    {
+      "name": "light line number background",
+      "group": "theme-light",
+      "value": "#E4E4E4",
+      "source": "stylers.model.xml Line number margin bgColor"
+    },
+    {
+      "name": "light indent guide colour",
+      "group": "theme-light",
+      "value": "#C0C0C0",
+      "source": "stylers.model.xml Indent guideline style"
+    },
+    {
+      "name": "light tab strip background",
+      "group": "chrome",
+      "value": "#C0C0C0",
+      "source": "sampled from captured original light UI"
+    },
+    {
+      "name": "active tab background",
+      "group": "chrome",
+      "value": "#FFFFFF",
+      "source": "sampled from captured original light UI"
+    },
+    {
+      "name": "active tab top accent",
+      "group": "chrome",
+      "value": "#FAAA3C",
+      "source": "sampled from captured original light UI (orange active-tab indicator)"
+    },
+    {
+      "name": "light status bar background",
+      "group": "chrome",
+      "value": "#F0F0F0",
+      "source": "sampled from captured original light UI"
+    },
+    {
+      "name": "dark editor font",
+      "group": "theme-dark",
+      "value": "Consolas",
+      "source": "themes/DarkModeDefault.xml Default Style fontName"
+    },
+    {
+      "name": "dark editor font size",
+      "group": "theme-dark",
+      "value": 10,
+      "unit": "pt",
+      "source": "themes/DarkModeDefault.xml Default Style fontSize"
+    },
+    {
+      "name": "dark editor background",
+      "group": "theme-dark",
+      "value": "#3F3F3F",
+      "source": "themes/DarkModeDefault.xml Default Style bgColor"
+    },
+    {
+      "name": "dark editor text",
+      "group": "theme-dark",
+      "value": "#DCDCCC",
+      "source": "themes/DarkModeDefault.xml Default Style fgColor"
+    },
+    {
+      "name": "dark current line background",
+      "group": "theme-dark",
+      "value": "#101010",
+      "source": "themes/DarkModeDefault.xml Current line background colour"
+    },
+    {
+      "name": "dark selection background",
+      "group": "theme-dark",
+      "value": "#585858",
+      "source": "themes/DarkModeDefault.xml Selected text colour"
+    },
+    {
+      "name": "dark caret colour",
+      "group": "theme-dark",
+      "value": "#8FAF9F",
+      "source": "themes/DarkModeDefault.xml Caret colour"
+    },
+    {
+      "name": "dark line number foreground",
+      "group": "theme-dark",
+      "value": "#8A8A8A",
+      "source": "themes/DarkModeDefault.xml Line number margin fgColor"
+    },
+    {
+      "name": "dark line number background",
+      "group": "theme-dark",
+      "value": "#0C0C0C",
+      "source": "themes/DarkModeDefault.xml Line number margin bgColor"
+    },
+    {
+      "name": "dark indent guide colour",
+      "group": "theme-dark",
+      "value": "#4F5F5F",
+      "source": "themes/DarkModeDefault.xml Indent guideline style"
+    },
+    {
+      "name": "dark active tab indicator",
+      "group": "chrome",
+      "value": "#80D4B2",
+      "source": "sampled from captured original dark UI"
+    },
+    {
+      "name": "dark chrome background",
+      "group": "chrome",
+      "value": "#3F3F3F",
+      "source": "sampled from captured original dark UI"
+    },
+    {
+      "name": "editor font pixel height at 100% zoom",
+      "group": "typography",
+      "value": 13,
+      "unit": "px",
+      "source": "FUN_14005b160 at 0x14005b160: lfHeight = -MulDiv(point_size, dpi, 72); Windows MulDiv rounds to nearest integer, so 10 pt at 96 dpi = 13 px (muldiv/gdi_font_height_px/BASE_PX in app/src/app.rs)"
+    },
+    {
+      "name": "zoom step",
+      "group": "typography",
+      "value": 10,
+      "unit": "%",
+      "source": "captured original UI (View > Zoom: 100% -> 110% -> 120%)"
+    },
+    {
+      "name": "zoom range",
+      "group": "typography",
+      "value": "20% to 500%",
+      "source": "app/src/app.rs zoom_by clamps to 20..500; original limits estimated from Scintilla zoom range"
+    },
+    {
+      "name": "default zoom",
+      "group": "typography",
+      "value": 100,
+      "unit": "%",
+      "source": "captured original UI"
+    },
+    {
+      "name": "tab size",
+      "group": "editing",
+      "value": 4,
+      "unit": "columns",
+      "source": "FUN_14015d4e0 at 0x14015d4e0: reads <TabSetting size=...>; when size is missing, -1 or 0 it forces 4; other positive values are used as stored"
+    },
+    {
+      "name": "replace by space default",
+      "group": "editing",
+      "value": "off unless <TabSetting replaceBySpace=\"yes\">",
+      "source": "FUN_14015d4e0 at 0x14015d4e0: only the literal yes sets the flag; replaceBySpace is written back by FUN_140166350 at 0x140166350"
+    },
+    {
+      "name": "horizontal scroll tab width",
+      "group": "editing",
+      "value": "uses configured tab size",
+      "source": "app/src/editor.rs max_cols(doc, cfg.tab_size) after decompiling <TabSetting size> in FUN_14015d4e0 at 0x14015d4e0"
+    },
+    {
+      "name": "status bar document size format",
+      "group": "status-bar",
+      "value": "length: {bytes}    lines: {count}",
+      "source": "FUN_1400dc250 at 0x1400dc250: L\"length: $STR_REPLACE1$    lines: $STR_REPLACE2$\"; SCI_GETLENGTH (0x7D6) is the byte length including EOL bytes, implemented by Document::scintilla_length in app/src/doc.rs"
+    },
+    {
+      "name": "status bar caret format",
+      "group": "status-bar",
+      "value": "Ln: {line}    Col: {column}",
+      "source": "FUN_1400dc250 at 0x1400dc250: L\"Ln: $STR_REPLACE1$    Col: $STR_REPLACE2$\" using SCI_LINEFROMPOSITION (0x876)+1 and SCI_GETCOLUMN (0x851)+1; SCI_GETCOLUMN expands tabs to tab stops, implemented by Document::col_of(pos, tab_size) in app/src/doc.rs"
+    },
+    {
+      "name": "status bar selection format",
+      "group": "status-bar",
+      "value": "Sel: {selected characters} | {selected lines}",
+      "source": "FUN_1400dc250 at 0x1400dc250 prints Sel: <n1> | <n2>; FUN_1401b24d0 at 0x1401b24d0 computes selected characters via SCI_COUNTCHARACTERS (0xA49) and FUN_1401af970 at 0x1401af970 computes the line span (a selection ending at a line start excludes that line)"
+    },
+    {
+      "name": "status bar eol and encoding labels",
+      "group": "status-bar",
+      "value": "Windows (CR LF) / Unix (LF) / Macintosh (CR); UTF-8 / UTF-8-BOM / UTF-16 LE BOM / UTF-16 BE BOM / ANSI; INS / OVR",
+      "source": "FUN_1400d9140 at 0x1400d9140 (EOL), FUN_1400d9210 at 0x1400d9210 (encoding), string data 0x14047de58 INS and 0x14047db78 OVR"
+    },
+    {
+      "name": "status bar position format",
+      "group": "status-bar",
+      "value": "Pos: {position}",
+      "source": "FUN_1400dc250 at 0x1400dc250: L\"Pos: \""
+    },
+    {
+      "name": "status bar end-of-line labels",
+      "group": "status-bar",
+      "value": "Windows (CR LF), Unix (LF), Macintosh (CR)",
+      "source": "captured original UI; localization/english.xml"
+    },
+    {
+      "name": "status bar insert mode labels",
+      "group": "status-bar",
+      "value": "INS / OVR",
+      "source": "captured original UI"
+    },
+    {
+      "name": "status bar encoding label",
+      "group": "status-bar",
+      "value": "UTF-8",
+      "source": "captured original UI; binary strings \"UTF-8\""
+    },
+    {
+      "name": "large file restriction threshold",
+      "group": "large-file",
+      "value": 200,
+      "unit": "MB",
+      "source": "FUN_140191b40 at 0x140191b40: Large File Restriction dialog resets an empty or zero size field to 200 MB on EN_KILLFOCUS (SetDlgItemInt(..., 200, 0)) and displays bytes >> 20; loader FUN_14015d4e0 at 0x14015d4e0 reads largeFileRestriction/fileSizeMB"
+    },
+    {
+      "name": "large file size accepted range",
+      "group": "large-file",
+      "value": "1 to 4096 MB (config); dialog caps typed value at 2046 MB",
+      "source": "FUN_14015d4e0 at 0x14015d4e0: (uint)(v - 1) < 0x1000; FUN_140191b40 at 0x140191b40: values above 0x7FE (2046) clamped to 2046; app/src/app.rs LARGE_FILE_DIALOG_MAX_MB = 2046 and empty/zero fallback DEFAULT_LARGE_MB = 200"
+    },
+    {
+      "name": "large file restriction behaviour",
+      "group": "large-file",
+      "value": "when isEnabled (default on), syntax highlighting and folding are disabled for large files; word wrap is disabled only when deactivateWordWrap is true (default on, config 'no' turns it off); allowAutoCompletion/allowBraceMatch/allowSmartHilite/allowClickableLink/suppress2GBWarning default off (yes required) and their features are not implemented in NotepadX",
+      "source": "FUN_14015d4e0 at 0x14015d4e0 (largeFileRestriction block +0xbf0..+0xbf6); EditorCfg::large_restrict and EditorCfg::large_deactivate_word_wrap in app/src/editor.rs; binary strings \"Large File Restriction\", \"no syntax highlighting\""
+    },
+    {
+      "name": "large file detection",
+      "group": "large-file",
+      "value": "file size in bytes greater than threshold (fileSizeMB << 20, i.e. MB * 1024 * 1024)",
+      "source": "FUN_14015d4e0 at 0x14015d4e0: reads largeFileRestriction/fileSizeMB, accepts 1..4096 MB ((uint)(v-1) < 0x1000) and stores v << 20 as a byte count; FUN_140191b40 at 0x140191b40 stores value << 20 and displays bytes >> 20; comparison is against file size, not line count"
+    },
+    {
+      "name": "line index scan",
+      "group": "large-file",
+      "value": "single read of the whole file, then one memchr scan for newlines",
+      "source": "app/src/doc.rs build_lines (memchr); implementation choice for fast opening"
+    },
+    {
+      "name": "measured open time for a 64 MB file (debug build)",
+      "group": "performance",
+      "value": 398,
+      "unit": "ms",
+      "source": "cargo test doc::tests::large_file_opens_quickly: 64,011,887 bytes / 1,001,001 lines in 397.6 ms"
+    },
+    {
+      "name": "configuration keys understood",
+      "group": "config",
+      "value": "GUIConfig (ToolBar, StatusBar, MenuBar, TabBar: hide/show/position/orientation), RememberLastSession, KeepSessionAbsentFileEntries, DetectEncoding, SaveAllConfirm, MaintainIndent, Auto-detection, TrayIcon, Caret, TabSetting, largeFileRestriction, view settings (zoom, zoom2, lineNumberMargin, Wrap, lineWrapMethod, whiteSpaceShow, eolShow), FinderConfig (matchWord, matchCase, wrap, directionDown, searchMode)",
+      "source": "FUN_14015d4e0 at 0x14015d4e0 (GUIConfigs/GUIConfig reader), FUN_140166350 at 0x140166350 (writer), FUN_140162510 at 0x140162510 / FUN_1401653e0 at 0x1401653e0 (view settings), FUN_14014c150 at 0x14014c150 / FUN_14016a210 at 0x14016a210 (FinderConfig)"
+    },
+    {
+      "name": "status bar zoom segment",
+      "group": "status-bar",
+      "value": "none (zoom is a persisted per-view Scintilla integer)",
+      "source": "FUN_1400dc250 at 0x1400dc250 sets length/lines, Ln/Col, Sel/Pos; no zoom status format string exists; FUN_140162510 at 0x140162510 reads zoom and zoom2, FUN_1401653e0 at 0x1401653e0 writes them"
+    },
+    {
+      "name": "bold font weight",
+      "group": "typography",
+      "value": 700,
+      "source": "FUN_14005b160 at 0x14005b160: lfWeight = 700 when the bold flag is set"
+    },
+    {
+      "name": "top-level menus",
+      "group": "menus",
+      "value": 13,
+      "unit": "menus",
+      "source": "notepad++.exe RT_MENU 1500 (rva 0x7e4fe0): File, Edit, Search, View, Encoding, Language, Settings, Tools, Macro, Run, Plugins, Window, ?; flat (non-compact) Language menu"
+    },
+    {
+      "name": "top-level menu order",
+      "group": "menus",
+      "value": "File, Edit, Search, View, Encoding, Language, Settings, Tools, Macro, Run, Plugins, Window, ?",
+      "source": "RT_MENU 1500; app/src/menus.rs TOP_MENUS"
+    },
+    {
+      "name": "menu items in tree",
+      "group": "menus",
+      "value": 483,
+      "source": "Counted from RT_MENU 1500 after expanding runtime entries (Recent Files, bundled shortcuts.xml macro and Run commands, Plugins Admin, window documents list): app/src/menus.rs MenuNode::Item entries"
+    },
+    {
+      "name": "menu separators in tree",
+      "group": "menus",
+      "value": 46,
+      "source": "RT_MENU 1500 separators (id 0, empty label) including runtime separators; app/src/menus.rs MenuNode::Sep entries"
+    },
+    {
+      "name": "submenus in tree",
+      "group": "menus",
+      "value": 56,
+      "source": "RT_MENU 1500 popup items plus runtime Recent Files; app/src/menus.rs MenuNode::Sub entries"
+    },
+    {
+      "name": "menu labels and command ids",
+      "group": "menus",
+      "value": "taken verbatim from RT_MENU 1500, brand-neutralised (Notepad++ -> NotepadX), accelerator markers stripped",
+      "source": "RT_MENU 1500 menu strings; brand placeholder rule"
+    },
+    {
+      "name": "menu shortcut hints",
+      "group": "menus",
+      "value": "default accelerator table (winKeyDefs) with first matching shortcut per command; Scintilla key map for Ctrl+D duplicate line, Ctrl+Q toggle single line comment, Ctrl+Shift+K block comment, Ctrl+Num + / - / / for zoom",
+      "source": "default shortcut table in the original's Parameters.cpp (WinMenuKeyDefs) version v8.9 and ScintillaKeyMap defaults; cross-checked with notepad++.exe accelerator resources; missing hints are left blank rather than guessed"
+    },
+    {
+      "name": "menu item enabled / checked rules",
+      "group": "menus",
+      "value": "Undo/Redo need history; Cut/Copy need selection; Reload/Open Containing Folder need a saved file; Close All but Active needs 2+ documents; toggles (Always on Top, Full Screen Mode, Show Space and Tab, Show End of Line, Show All Characters, Show Indent Guide, Word wrap, Restore Default Zoom) show check marks; EOL and Encoding items show a check mark for the active value; Language shows a check mark for the active language; Recording macro enabled only while not recording, Stop only while recording, Playback only with a recorded macro; commands not implemented are shown disabled",
+      "source": "app/src/chrome.rs cmd_state; behaviour of the original's menu update rules and template 1500 present/absent items"
+    },
+    {
+      "name": "flat Language menu order",
+      "group": "menus",
+      "value": "None (Normal Text), separator, ActionScript ... YAML (alphabetical, 92 languages), separator, Define your language..., Open User Defined Language folder..., NotepadX User Defined Languages Collection, User-Defined",
+      "source": "RT_MENU 1500 Language popup (non-compact variant)"
+    },
+    {
+      "name": "bundled Run commands",
+      "group": "menus",
+      "value": "Get PHP help (Alt+F1), Wikipedia Search (Alt+F2), Open selected file path in new instance (Alt+F3)",
+      "source": "shipped shortcuts.xml UserDefinedCommands (Key 112/114/117 with Alt=yes)"
+    },
+    {
+      "name": "bundled macro",
+      "group": "menus",
+      "value": "Trim Trailing Space and Save (Alt+Shift+S)",
+      "source": "shipped shortcuts.xml Macros entry; inserted into the Macro menu at the position used by Notepad_plus.cpp startup code"
+    },
+    {
+      "name": "Find dialog client size",
+      "group": "dialogs",
+      "value": "617 x 320",
+      "unit": "px",
+      "source": "RT_DIALOG 1600 (411 x 197 dialog units, 8pt MS Shell Dlg at 96 dpi: x1.5, x1.625); edge of dialog + 31 px custom title bar"
+    },
+    {
+      "name": "Find dialog title",
+      "group": "dialogs",
+      "value": "Find / Replace / Find in Files / Find in Projects / Mark (equals active tab)",
+      "source": "RT_DIALOG 1600 tabs created in FindReplaceDlg.cpp (Find, Replace, Find in Files, Find in Projects, Mark) and localization/english.xml Find@titleFind/titleReplace/titleFindInFiles/titleFindInProjects/titleMark"
+    },
+    {
+      "name": "Find dialog tab order",
+      "group": "dialogs",
+      "value": "Find, Replace, Find in Files, Find in Projects, Mark",
+      "source": "FindReplaceDlg.cpp startup tab insertion order (v8.9); RT_DIALOG 1600"
+    },
+    {
+      "name": "Find dialog button column",
+      "group": "dialogs",
+      "value": "Find: Find Next, Count, Find All in Current Document, Find All in All Opened Documents, Close; Replace: Find Next, Count, Find All in Current Document, Replace, Replace All, Close; Find in Files: Find All, Replace in Files, Close",
+      "source": "RT_DIALOG 1600 control captions and ids (1, 1614, 1641, 1636, 1608, 1609, 1635, 1656, 1660, 2), localized in english.xml Find items"
+    },
+    {
+      "name": "Find dialog options",
+      "group": "dialogs",
+      "value": "Backward direction, Match whole word only, Match case, Wrap around, In selection, Search mode: Normal / Extended (\\n, \\r, \\t, \\0, \\x...) / Regular expression (. matches newline disabled)",
+      "source": "RT_DIALOG 1600 control captions (1722, 1603, 1604, 1606, 1632, 1625, 1626, 1605, 1703); english.xml Find items"
+    },
+    {
+      "name": "Go To dialog client size",
+      "group": "dialogs",
+      "value": "387 x 122",
+      "unit": "px",
+      "source": "RT_DIALOG 2000 (258 x 75 dialog units)"
+    },
+    {
+      "name": "Go To dialog layout",
+      "group": "dialogs",
+      "value": "Line / Offset radio buttons; You are here: value box; You want to go to: edit box; You can't go further than: <max line>; buttons Go and I'm going nowhere at the right",
+      "source": "RT_DIALOG 2000 controls 2007, 2008, 2004, 2002, 2005, 2001, 2006, 2003, 1, 2; captions from english.xml GoToLine"
+    },
+    {
+      "name": "Run dialog client size",
+      "group": "dialogs",
+      "value": "603 x 130",
+      "unit": "px",
+      "source": "RT_DIALOG 1900 (402 x 80 dialog units)"
+    },
+    {
+      "name": "Run dialog layout",
+      "group": "dialogs",
+      "value": "group box 'The Program to Run' with edit box, browse '...' and '+' buttons; buttons Run, Save..., Cancel; Ctrl/Cmd variables hint",
+      "source": "RT_DIALOG 1900 controls 1903, 1902, 1901, 1905, 1, 1904, 2; english.xml Run items"
+    },
+    {
+      "name": "Save prompt client size",
+      "group": "dialogs",
+      "value": "468 x 130",
+      "unit": "px",
+      "source": "RT_DIALOG 1760 (312 x 80 dialog units), title 'Save'"
+    },
+    {
+      "name": "dialog title bar and control metrics",
+      "group": "dialogs",
+      "value": "custom title bar 31 px high, left-aligned title, 46 px close button with red hover; body #F0F0F0 (light) / #2D2D2D (dark); buttons 23-27 px high, fill #E1E1E1, border #ADADAD, hover #E5F1FB with #0078D7 border; fields white with #7A7A7A border; check boxes 13 px",
+      "source": "original dialog templates use 8pt MS Shell Dlg and 14 dialog-unit (23 px) push buttons; colours matched to classic Windows 10/11 dialog chrome measured from Notepad++ screenshots; implementation in app/src/dlg.rs"
+    }
+  ]
+}

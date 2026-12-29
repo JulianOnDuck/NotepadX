@@ -1,0 +1,17 @@
+[package]
+name = "notepadx"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+eframe = "=0.29.1"
+egui = "=0.29.1"
+image = { version = "=0.25.10", default-features = false, features = ["png"] }
+memchr = "=2.8.3"
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = "thin"
+codegen-units = 1
+strip = true
